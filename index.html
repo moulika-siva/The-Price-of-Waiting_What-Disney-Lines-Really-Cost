@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Price of Waiting: What Disney Lines Really Cost</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/vega@5.30.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6.26.0"></script>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <ul>
+    <li><a href="#introduction">Introduction</a></li>
+    <li><a href="#data">Data</a></li>
+    <li><a href="#visualizations">Visualizations</a></li>
+    <li><a href="#findings">Findings</a></li>
+    <li><a href="#references">References</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>The Price of Waiting</h1>
+    <p class="subtitle">What Disney lines really cost, and how to spend less of your trip standing in them.</p>
+    <p class="authors">Bhavi Doshi, Garima Lalwani, and Moulika Sivalenka<br>Information Presentation and Visualization, Professor Yang</p>
+  </div>
+  <div class="sign" role="img" aria-label="Posted wait sign: 62 minutes">
+    <p class="sign-label">Posted wait</p>
+    <p class="sign-number">62 min</p>
+    <p class="sign-caption">The longest average posted wait of any Walt Disney World attraction in 2025.</p>
+  </div>
+</header>
+
+<main>
+
+  <section id="introduction">
+    <h2>Introduction</h2>
+    <p>Almost everyone has a favorite Disney World memory, but most of us also remember standing in line for hours. After seven hours in a park, you might have only gotten on four rides. Time is one of the biggest factors in the value of a visit. Disney even sells paid line-skipping passes, because people will spend money to avoid waiting.</p>
+    <p>Our project uses eleven years of crowd and wait-time data to help visitors plan a smarter trip. We focus on three questions:</p>
+    <ol class="questions">
+      <li>When is the best time of year to visit?</li>
+      <li>Which park should you pick?</li>
+      <li>Which rides are actually worth the wait?</li>
+    </ol>
+  </section>
+
+  <section id="data">
+    <h2>The data</h2>
+    <p>We use two files from the <a href="https://www.kaggle.com/datasets/chadwambles/walt-disney-world-wait-times">Walt Disney World Wait Times dataset on Kaggle</a>, compiled by Chad Wambles from posted wait times and crowd calendars published by <a href="https://queue-times.com/">Queue-Times.com</a>.</p>
+    <p>The <strong>daily crowd calendar</strong> has 16,682 rows and 17 columns, with one row for each park on each day from January 2015 through September 2026. It includes a daily crowd score from 0 to 100, the number of minutes the park was open, and yes/no indicators for early entry, extended evening hours, special events, holidays, and rain. The <strong>ride wait summary</strong> has 2,022 rows and 8 columns, giving each attraction's average and maximum posted wait for each year, its park, and whether it has been retired.</p>
+    <p>Because the source changed how it calculates crowd scores in 2022, scores cannot be fairly compared across years, so we focus on patterns within a single year. We kept 2022 through 2026, flagged 2026 as a partial year, and handled missing operating hours. For the ride file, we combined the average and maximum waits into one row per ride, removed retired attractions, and added an attraction category (thrill, family, show, meet-and-greet, or walk-through). Ride comparisons use 2025, the most recent complete year. All waits are the times Disney posts, which tend to run longer than actual waits.</p>
+  </section>
+
+  <section id="visualizations">
+    <h2>Visualizations</h2>
+
+    <h3>1. When are the parks busiest?</h3>
+    <p class="how-to">Hover over a point to see that week's crowd score. Drag across the small chart at the bottom to zoom into any part of the year, and click outside the selection to reset.</p>
+    <div class="chart" data-spec="viz1.json"><p class="chart-placeholder">Loading chart…</p></div>
+    <p class="takeaway">Crowds were lowest in late summer and September, when Hollywood Studios and Magic Kingdom reached their quietest weeks of 2025. Epcot was the busiest park through much of the year, especially in January and March, while Hollywood Studios was usually the calmest choice. Visitors with flexible dates can save the most time by going in early fall.</p>
+
+    <h3>2. [Bhavi's visualization title]</h3>
+    <p class="how-to">[How to use the interaction, if any.]</p>
+    <div class="chart" data-spec="bhavi.json"><p class="chart-placeholder">Loading chart…</p></div>
+    <p class="takeaway">[Takeaway paragraph.]</p>
+
+    <h3>3. [Garima's visualization title]</h3>
+    <p class="how-to">[How to use the interaction, if any.]</p>
+    <div class="chart" data-spec="garima.json"><p class="chart-placeholder">Loading chart…</p></div>
+    <p class="takeaway">[Takeaway paragraph.]</p>
+
+    <h3>4. Which rides are worth the wait?</h3>
+    <p class="how-to">Choose a category with the buttons above the chart. Rides are ranked by average wait. Orange bars mark rides whose peak wait is much longer than expected, and blue bars mark rides whose peak wait is shorter than expected. The black tick shows the maximum wait we would expect from the ride's average.</p>
+    <div class="chart" data-spec="viz2.json"><p class="chart-placeholder">Loading chart…</p></div>
+    <p class="takeaway">[Name the top rides in one or two categories.] Rides near the top with gray bars have long but predictable waits, so they are worth planning a day around. Orange rides can spike far above their usual wait, so they are best ridden on quieter days or early in the morning. Blue rides rarely get much longer than usual, so they are safer to fit in at any time.</p>
+
+    <h3>5. [Tableau visualization title]</h3>
+    <p class="how-to">[How to use the interaction.]</p>
+    <div class="tableau-embed">
+      <!-- Paste the Tableau Public embed code here (Share > Embed Code). -->
+      <p class="chart-placeholder">The Tableau chart will appear here.</p>
+    </div>
+    <p class="takeaway">[Takeaway paragraph.]</p>
+  </section>
+
+  <section id="findings">
+    <h2>Findings</h2>
+    <p><strong>Go in early fall.</strong> Late August and September were the quietest weeks of 2025 at most parks, while the start of the year and the holidays were the busiest.</p>
+    <p><strong>Pick the park by month.</strong> Hollywood Studios was usually the calmest park, and Epcot was often the busiest. Checking the month you plan to visit can save hours of waiting.</p>
+    <p><strong>Plan around predictable headliners.</strong> Some rides always have long but steady waits and are worth building a day around. Others spike unpredictably and are better saved for quiet days.</p>
+    <p><strong>Future work.</strong> Our data shows posted waits rather than actual waits, and ride waits are only summarized by year. With daily ride-level data, future work could show how each ride's wait changes through the season. Adding ticket and Lightning Lane prices would also let us measure the cost of waiting in dollars as well as time.</p>
+  </section>
+
+  <section id="references">
+    <h2>References</h2>
+    <ul class="references">
+      <li><a href="[link]">An Exploratory Analysis of Walt Disney World Wait Times</a></li>
+      <li><a href="[link]">Predicting the Expected Waiting Time of Popular Attractions in Walt Disney World</a></li>
+      <li><a href="https://www.kaggle.com/datasets/chadwambles/walt-disney-world-wait-times">Walt Disney World Wait Times dataset, Kaggle (CC BY 4.0)</a></li>
+      <li><a href="https://queue-times.com/">Queue-Times.com, source of the wait time and crowd data</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>Data powered by Queue-Times.com and compiled by Chad Wambles on Kaggle under a CC BY 4.0 license. Built by Bhavi Doshi, Garima Lalwani, and Moulika Sivalenka.</p>
+</footer>
+
+<script>
+  document.querySelectorAll(".chart[data-spec]").forEach(function (el) {
+    var spec = el.getAttribute("data-spec");
+    vegaEmbed(el, spec, { actions: false }).catch(function () {
+      el.innerHTML = '<p class="chart-error">Could not load ' + spec +
+        '. Make sure the file is in the same folder as index.html, then refresh. Charts only load through Live Server or GitHub Pages, not by opening the file directly.</p>';
+    });
+  });
+</script>
+
+</body>
+</html>
