@@ -1,0 +1,718 @@
+ride_id,ride_name,park_name,year,avg_wait,max_wait,category,wait_tier
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2015,29,55,thrill,medium
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2016,30,57,thrill,medium
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2017,36,67,thrill,medium
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2018,39,72,thrill,medium
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2019,41,75,thrill,medium
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2020,30,53,thrill,medium
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2021,21,38,thrill,medium
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2022,18,31,thrill,short
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2023,17,30,thrill,short
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2024,20,35,thrill,medium
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2025,18,33,thrill,short
+110,Expedition Everest - Legend of the Forbidden Mountain,Animal Kingdom,2026,18,33,thrill,short
+112,Kali River Rapids,Animal Kingdom,2015,39,78,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2016,34,77,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2017,35,81,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2018,35,79,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2019,42,83,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2020,15,37,thrill,short
+112,Kali River Rapids,Animal Kingdom,2021,24,48,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2022,29,52,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2023,25,46,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2024,29,53,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2025,29,54,thrill,medium
+112,Kali River Rapids,Animal Kingdom,2026,29,57,thrill,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2015,31,63,family,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2016,36,75,family,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2017,39,79,family,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2018,46,83,family,long
+113,Kilimanjaro Safaris,Animal Kingdom,2019,54,90,family,long
+113,Kilimanjaro Safaris,Animal Kingdom,2020,31,56,family,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2021,33,57,family,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2022,48,85,family,long
+113,Kilimanjaro Safaris,Animal Kingdom,2023,35,71,family,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2024,35,70,family,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2025,32,65,family,medium
+113,Kilimanjaro Safaris,Animal Kingdom,2026,30,64,family,medium
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2015,19,51,meet-and-greet,short
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2016,15,40,meet-and-greet,short
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2019,30,54,meet-and-greet,medium
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2020,35,59,meet-and-greet,medium
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2022,43,72,meet-and-greet,medium
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2023,40,72,meet-and-greet,medium
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2024,38,72,meet-and-greet,medium
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2025,30,59,meet-and-greet,medium
+116,Meet Favorite Disney Pals at Adventurers Outpost,Animal Kingdom,2026,28,56,meet-and-greet,medium
+117,Toy Story Mania!,Hollywood Studios,2015,73,106,family,long
+117,Toy Story Mania!,Hollywood Studios,2016,60,101,family,long
+117,Toy Story Mania!,Hollywood Studios,2017,53,91,family,long
+117,Toy Story Mania!,Hollywood Studios,2018,61,99,family,long
+117,Toy Story Mania!,Hollywood Studios,2019,53,95,family,long
+117,Toy Story Mania!,Hollywood Studios,2020,34,66,family,medium
+117,Toy Story Mania!,Hollywood Studios,2021,35,61,family,medium
+117,Toy Story Mania!,Hollywood Studios,2022,36,60,family,medium
+117,Toy Story Mania!,Hollywood Studios,2023,34,58,family,medium
+117,Toy Story Mania!,Hollywood Studios,2024,31,54,family,medium
+117,Toy Story Mania!,Hollywood Studios,2025,27,49,family,medium
+117,Toy Story Mania!,Hollywood Studios,2026,31,52,family,medium
+120,Star Tours – The Adventures Continue,Hollywood Studios,2015,20,52,family,medium
+120,Star Tours – The Adventures Continue,Hollywood Studios,2016,24,65,family,medium
+120,Star Tours – The Adventures Continue,Hollywood Studios,2017,28,66,family,medium
+120,Star Tours – The Adventures Continue,Hollywood Studios,2018,23,52,family,medium
+120,Star Tours – The Adventures Continue,Hollywood Studios,2019,22,47,family,medium
+120,Star Tours – The Adventures Continue,Hollywood Studios,2020,24,48,family,medium
+120,Star Tours – The Adventures Continue,Hollywood Studios,2021,22,44,family,medium
+120,Star Tours – The Adventures Continue,Hollywood Studios,2022,13,27,family,short
+120,Star Tours – The Adventures Continue,Hollywood Studios,2023,11,22,family,short
+120,Star Tours – The Adventures Continue,Hollywood Studios,2024,9,19,family,short
+120,Star Tours – The Adventures Continue,Hollywood Studios,2025,7,15,family,short
+120,Star Tours – The Adventures Continue,Hollywood Studios,2026,7,13,family,short
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2015,43,93,thrill,medium
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2016,42,100,thrill,medium
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2017,49,107,thrill,long
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2018,49,92,thrill,long
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2019,69,122,thrill,long
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2020,53,91,thrill,long
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2021,48,82,thrill,long
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2022,59,84,thrill,long
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2023,40,69,thrill,medium
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2024,35,60,thrill,medium
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2025,29,49,thrill,medium
+123,The Twilight Zone™ Tower of Terror,Hollywood Studios,2026,30,53,thrill,medium
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2015,15,55,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2016,15,51,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2017,16,40,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2018,18,32,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2019,19,32,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2020,17,28,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2021,14,20,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2022,14,20,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2023,13,18,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2024,12,17,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2025,11,14,show,short
+125,"Monsters, Inc. Laugh Floor",Magic Kingdom,2026,10,12,show,short
+126,The Barnstormer,Magic Kingdom,2015,16,35,thrill,short
+126,The Barnstormer,Magic Kingdom,2016,19,38,thrill,short
+126,The Barnstormer,Magic Kingdom,2017,21,41,thrill,medium
+126,The Barnstormer,Magic Kingdom,2018,23,46,thrill,medium
+126,The Barnstormer,Magic Kingdom,2019,23,52,thrill,medium
+126,The Barnstormer,Magic Kingdom,2020,18,38,thrill,short
+126,The Barnstormer,Magic Kingdom,2021,15,32,thrill,short
+126,The Barnstormer,Magic Kingdom,2022,12,20,thrill,short
+126,The Barnstormer,Magic Kingdom,2023,11,21,thrill,short
+126,The Barnstormer,Magic Kingdom,2024,11,19,thrill,short
+126,The Barnstormer,Magic Kingdom,2025,11,19,thrill,short
+126,The Barnstormer,Magic Kingdom,2026,10,18,thrill,short
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2015,19,50,family,short
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2016,21,59,family,medium
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2017,21,50,family,medium
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2018,20,48,family,medium
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2019,21,46,family,medium
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2020,18,39,family,short
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2021,18,37,family,short
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2022,13,24,family,short
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2023,12,25,family,short
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2024,11,23,family,short
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2025,10,21,family,short
+127,Under the Sea - Journey of The Little Mermaid,Magic Kingdom,2026,10,20,family,short
+128,Enchanted Tales with Belle,Magic Kingdom,2015,26,58,show,medium
+128,Enchanted Tales with Belle,Magic Kingdom,2016,27,62,show,medium
+128,Enchanted Tales with Belle,Magic Kingdom,2017,33,74,show,medium
+128,Enchanted Tales with Belle,Magic Kingdom,2018,30,63,show,medium
+128,Enchanted Tales with Belle,Magic Kingdom,2019,28,58,show,medium
+128,Enchanted Tales with Belle,Magic Kingdom,2020,31,63,show,medium
+128,Enchanted Tales with Belle,Magic Kingdom,2023,27,55,show,medium
+128,Enchanted Tales with Belle,Magic Kingdom,2024,25,47,show,medium
+128,Enchanted Tales with Belle,Magic Kingdom,2025,19,38,show,short
+128,Enchanted Tales with Belle,Magic Kingdom,2026,18,35,show,short
+129,Seven Dwarfs Mine Train,Magic Kingdom,2015,71,119,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2016,77,129,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2017,89,146,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2018,91,140,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2019,90,136,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2020,66,93,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2021,62,83,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2022,68,86,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2023,68,87,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2024,59,75,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2025,46,59,thrill,long
+129,Seven Dwarfs Mine Train,Magic Kingdom,2026,47,59,thrill,long
+130,Big Thunder Mountain Railroad,Magic Kingdom,2015,33,71,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2016,35,68,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2017,39,74,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2018,42,79,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2019,45,84,thrill,long
+130,Big Thunder Mountain Railroad,Magic Kingdom,2020,43,70,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2021,32,50,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2022,35,56,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2023,30,52,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2024,29,50,thrill,medium
+130,Big Thunder Mountain Railroad,Magic Kingdom,2025,53,86,thrill,long
+130,Big Thunder Mountain Railroad,Magic Kingdom,2026,32,52,thrill,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2015,26,58,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2016,31,64,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2017,39,72,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2018,38,68,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2019,38,70,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2020,28,49,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2021,28,47,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2022,21,36,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2023,20,36,family,medium
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2024,17,30,family,short
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2025,15,26,family,short
+131,Buzz Lightyear’s Space Ranger Spin,Magic Kingdom,2026,23,37,family,medium
+132,Dumbo the Flying Elephant,Magic Kingdom,2015,18,53,family,short
+132,Dumbo the Flying Elephant,Magic Kingdom,2016,22,59,family,medium
+132,Dumbo the Flying Elephant,Magic Kingdom,2017,23,55,family,medium
+132,Dumbo the Flying Elephant,Magic Kingdom,2018,23,54,family,medium
+132,Dumbo the Flying Elephant,Magic Kingdom,2019,23,51,family,medium
+132,Dumbo the Flying Elephant,Magic Kingdom,2020,14,33,family,short
+132,Dumbo the Flying Elephant,Magic Kingdom,2021,16,34,family,short
+132,Dumbo the Flying Elephant,Magic Kingdom,2022,11,21,family,short
+132,Dumbo the Flying Elephant,Magic Kingdom,2023,10,21,family,short
+132,Dumbo the Flying Elephant,Magic Kingdom,2024,10,19,family,short
+132,Dumbo the Flying Elephant,Magic Kingdom,2025,9,19,family,short
+132,Dumbo the Flying Elephant,Magic Kingdom,2026,9,19,family,short
+133,"""it's a small world""",Magic Kingdom,2015,18,63,family,short
+133,"""it's a small world""",Magic Kingdom,2016,21,62,family,medium
+133,"""it's a small world""",Magic Kingdom,2017,22,49,family,medium
+133,"""it's a small world""",Magic Kingdom,2018,22,43,family,medium
+133,"""it's a small world""",Magic Kingdom,2019,24,47,family,medium
+133,"""it's a small world""",Magic Kingdom,2020,28,47,family,medium
+133,"""it's a small world""",Magic Kingdom,2021,26,48,family,medium
+133,"""it's a small world""",Magic Kingdom,2022,16,28,family,short
+133,"""it's a small world""",Magic Kingdom,2023,13,25,family,short
+133,"""it's a small world""",Magic Kingdom,2024,12,22,family,short
+133,"""it's a small world""",Magic Kingdom,2025,10,20,family,short
+133,"""it's a small world""",Magic Kingdom,2026,9,18,family,short
+134,Jungle Cruise,Magic Kingdom,2015,32,70,family,medium
+134,Jungle Cruise,Magic Kingdom,2016,37,80,family,medium
+134,Jungle Cruise,Magic Kingdom,2017,44,84,family,medium
+134,Jungle Cruise,Magic Kingdom,2018,45,85,family,long
+134,Jungle Cruise,Magic Kingdom,2019,49,94,family,long
+134,Jungle Cruise,Magic Kingdom,2020,42,71,family,medium
+134,Jungle Cruise,Magic Kingdom,2021,48,71,family,long
+134,Jungle Cruise,Magic Kingdom,2022,55,81,family,long
+134,Jungle Cruise,Magic Kingdom,2023,44,69,family,medium
+134,Jungle Cruise,Magic Kingdom,2024,42,66,family,medium
+134,Jungle Cruise,Magic Kingdom,2025,33,55,family,medium
+134,Jungle Cruise,Magic Kingdom,2026,32,53,family,medium
+135,Mad Tea Party,Magic Kingdom,2015,10,24,family,short
+135,Mad Tea Party,Magic Kingdom,2016,12,27,family,short
+135,Mad Tea Party,Magic Kingdom,2017,13,28,family,short
+135,Mad Tea Party,Magic Kingdom,2018,13,37,family,short
+135,Mad Tea Party,Magic Kingdom,2019,13,28,family,short
+135,Mad Tea Party,Magic Kingdom,2020,12,23,family,short
+135,Mad Tea Party,Magic Kingdom,2021,12,23,family,short
+135,Mad Tea Party,Magic Kingdom,2022,9,15,family,short
+135,Mad Tea Party,Magic Kingdom,2023,8,14,family,short
+135,Mad Tea Party,Magic Kingdom,2024,8,12,family,short
+135,Mad Tea Party,Magic Kingdom,2025,8,13,family,short
+135,Mad Tea Party,Magic Kingdom,2026,8,13,family,short
+136,Peter Pan's Flight,Magic Kingdom,2015,57,101,family,long
+136,Peter Pan's Flight,Magic Kingdom,2016,60,95,family,long
+136,Peter Pan's Flight,Magic Kingdom,2017,63,95,family,long
+136,Peter Pan's Flight,Magic Kingdom,2018,65,97,family,long
+136,Peter Pan's Flight,Magic Kingdom,2019,62,93,family,long
+136,Peter Pan's Flight,Magic Kingdom,2020,40,64,family,medium
+136,Peter Pan's Flight,Magic Kingdom,2021,43,63,family,medium
+136,Peter Pan's Flight,Magic Kingdom,2022,53,70,family,long
+136,Peter Pan's Flight,Magic Kingdom,2023,52,69,family,long
+136,Peter Pan's Flight,Magic Kingdom,2024,43,57,family,medium
+136,Peter Pan's Flight,Magic Kingdom,2025,37,49,family,medium
+136,Peter Pan's Flight,Magic Kingdom,2026,38,49,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2015,23,54,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2016,23,52,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2017,32,65,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2018,30,62,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2019,30,61,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2020,36,63,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2021,33,57,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2022,29,53,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2023,26,47,family,medium
+137,Pirates of the Caribbean,Magic Kingdom,2024,19,39,family,short
+137,Pirates of the Caribbean,Magic Kingdom,2025,16,33,family,short
+137,Pirates of the Caribbean,Magic Kingdom,2026,17,32,family,short
+138,Space Mountain,Magic Kingdom,2015,51,94,thrill,long
+138,Space Mountain,Magic Kingdom,2016,57,105,thrill,long
+138,Space Mountain,Magic Kingdom,2017,70,120,thrill,long
+138,Space Mountain,Magic Kingdom,2018,64,109,thrill,long
+138,Space Mountain,Magic Kingdom,2019,66,109,thrill,long
+138,Space Mountain,Magic Kingdom,2020,44,67,thrill,medium
+138,Space Mountain,Magic Kingdom,2021,40,58,thrill,medium
+138,Space Mountain,Magic Kingdom,2022,38,54,thrill,medium
+138,Space Mountain,Magic Kingdom,2023,36,54,thrill,medium
+138,Space Mountain,Magic Kingdom,2024,32,49,thrill,medium
+138,Space Mountain,Magic Kingdom,2025,28,43,thrill,medium
+138,Space Mountain,Magic Kingdom,2026,28,41,thrill,medium
+140,Haunted Mansion,Magic Kingdom,2015,26,55,family,medium
+140,Haunted Mansion,Magic Kingdom,2016,29,59,family,medium
+140,Haunted Mansion,Magic Kingdom,2017,34,64,family,medium
+140,Haunted Mansion,Magic Kingdom,2018,37,69,family,medium
+140,Haunted Mansion,Magic Kingdom,2019,40,71,family,medium
+140,Haunted Mansion,Magic Kingdom,2020,31,55,family,medium
+140,Haunted Mansion,Magic Kingdom,2021,29,50,family,medium
+140,Haunted Mansion,Magic Kingdom,2022,38,61,family,medium
+140,Haunted Mansion,Magic Kingdom,2023,37,60,family,medium
+140,Haunted Mansion,Magic Kingdom,2024,32,53,family,medium
+140,Haunted Mansion,Magic Kingdom,2025,27,46,family,medium
+140,Haunted Mansion,Magic Kingdom,2026,24,39,family,medium
+141,The Magic Carpets of Aladdin,Magic Kingdom,2015,16,33,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2016,17,35,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2017,19,39,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2018,21,45,family,medium
+141,The Magic Carpets of Aladdin,Magic Kingdom,2019,24,51,family,medium
+141,The Magic Carpets of Aladdin,Magic Kingdom,2020,16,33,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2021,15,30,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2022,17,30,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2023,15,26,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2024,12,23,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2025,12,23,family,short
+141,The Magic Carpets of Aladdin,Magic Kingdom,2026,12,22,family,short
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2015,27,50,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2016,30,53,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2017,31,53,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2018,32,54,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2019,32,55,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2020,24,41,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2021,26,42,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2022,23,36,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2023,22,36,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2024,23,36,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2025,24,37,family,medium
+142,The Many Adventures of Winnie the Pooh,Magic Kingdom,2026,27,40,family,medium
+143,Tomorrowland Speedway,Magic Kingdom,2015,25,48,family,medium
+143,Tomorrowland Speedway,Magic Kingdom,2016,27,49,family,medium
+143,Tomorrowland Speedway,Magic Kingdom,2017,33,62,family,medium
+143,Tomorrowland Speedway,Magic Kingdom,2018,34,67,family,medium
+143,Tomorrowland Speedway,Magic Kingdom,2019,28,57,family,medium
+143,Tomorrowland Speedway,Magic Kingdom,2020,18,33,family,short
+143,Tomorrowland Speedway,Magic Kingdom,2021,16,30,family,short
+143,Tomorrowland Speedway,Magic Kingdom,2022,14,23,family,short
+143,Tomorrowland Speedway,Magic Kingdom,2023,13,22,family,short
+143,Tomorrowland Speedway,Magic Kingdom,2024,11,19,family,short
+143,Tomorrowland Speedway,Magic Kingdom,2025,10,18,family,short
+143,Tomorrowland Speedway,Magic Kingdom,2026,11,19,family,short
+144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2015,16,37,meet-and-greet,short
+144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2016,20,43,meet-and-greet,medium
+144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2019,18,36,meet-and-greet,short
+144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2020,22,43,meet-and-greet,medium
+144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2023,25,46,meet-and-greet,medium
+144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2024,24,44,meet-and-greet,medium
+144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2025,23,41,meet-and-greet,medium
+144,Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2026,20,40,meet-and-greet,medium
+145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2015,21,44,meet-and-greet,medium
+145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2016,20,39,meet-and-greet,medium
+145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2019,21,38,meet-and-greet,medium
+145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2020,28,48,meet-and-greet,medium
+145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2023,33,54,meet-and-greet,medium
+145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2024,32,53,meet-and-greet,medium
+145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2025,31,49,meet-and-greet,medium
+145,Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow,Magic Kingdom,2026,26,46,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2015,36,82,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2016,31,66,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2019,34,67,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2020,28,58,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2022,43,81,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2023,31,63,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2024,29,61,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2025,22,49,meet-and-greet,medium
+146,Meet Mickey at Town Square Theater,Magic Kingdom,2026,19,40,meet-and-greet,short
+147,Meet Ariel at Her Grotto,Magic Kingdom,2015,29,68,meet-and-greet,medium
+147,Meet Ariel at Her Grotto,Magic Kingdom,2016,27,61,meet-and-greet,medium
+147,Meet Ariel at Her Grotto,Magic Kingdom,2019,30,56,meet-and-greet,medium
+147,Meet Ariel at Her Grotto,Magic Kingdom,2020,34,53,meet-and-greet,medium
+147,Meet Ariel at Her Grotto,Magic Kingdom,2023,37,59,meet-and-greet,medium
+147,Meet Ariel at Her Grotto,Magic Kingdom,2024,33,53,meet-and-greet,medium
+147,Meet Ariel at Her Grotto,Magic Kingdom,2025,29,48,meet-and-greet,medium
+147,Meet Ariel at Her Grotto,Magic Kingdom,2026,26,43,meet-and-greet,medium
+152,Turtle Talk With Crush,Epcot,2015,13,19,show,short
+152,Turtle Talk With Crush,Epcot,2016,14,22,show,short
+152,Turtle Talk With Crush,Epcot,2017,15,25,show,short
+152,Turtle Talk With Crush,Epcot,2018,12,30,show,short
+152,Turtle Talk With Crush,Epcot,2019,11,28,show,short
+152,Turtle Talk With Crush,Epcot,2020,12,28,show,short
+152,Turtle Talk With Crush,Epcot,2021,11,12,show,short
+152,Turtle Talk With Crush,Epcot,2022,13,16,show,short
+152,Turtle Talk With Crush,Epcot,2023,16,18,show,short
+152,Turtle Talk With Crush,Epcot,2024,16,19,show,short
+152,Turtle Talk With Crush,Epcot,2025,15,18,show,short
+152,Turtle Talk With Crush,Epcot,2026,15,18,show,short
+153,The Seas with Nemo & Friends,Epcot,2015,12,28,family,short
+153,The Seas with Nemo & Friends,Epcot,2016,14,35,family,short
+153,The Seas with Nemo & Friends,Epcot,2017,14,39,family,short
+153,The Seas with Nemo & Friends,Epcot,2018,15,40,family,short
+153,The Seas with Nemo & Friends,Epcot,2019,16,41,family,short
+153,The Seas with Nemo & Friends,Epcot,2020,11,33,family,short
+153,The Seas with Nemo & Friends,Epcot,2021,12,27,family,short
+153,The Seas with Nemo & Friends,Epcot,2022,8,17,family,short
+153,The Seas with Nemo & Friends,Epcot,2023,8,15,family,short
+153,The Seas with Nemo & Friends,Epcot,2024,9,19,family,short
+153,The Seas with Nemo & Friends,Epcot,2025,10,22,family,short
+153,The Seas with Nemo & Friends,Epcot,2026,9,20,family,short
+155,Journey Into Imagination With Figment,Epcot,2015,13,28,family,short
+155,Journey Into Imagination With Figment,Epcot,2016,13,26,family,short
+155,Journey Into Imagination With Figment,Epcot,2017,15,31,family,short
+155,Journey Into Imagination With Figment,Epcot,2018,16,36,family,short
+155,Journey Into Imagination With Figment,Epcot,2019,13,32,family,short
+155,Journey Into Imagination With Figment,Epcot,2020,13,37,family,short
+155,Journey Into Imagination With Figment,Epcot,2021,11,22,family,short
+155,Journey Into Imagination With Figment,Epcot,2022,11,23,family,short
+155,Journey Into Imagination With Figment,Epcot,2023,11,23,family,short
+155,Journey Into Imagination With Figment,Epcot,2024,10,23,family,short
+155,Journey Into Imagination With Figment,Epcot,2025,10,21,family,short
+155,Journey Into Imagination With Figment,Epcot,2026,10,22,family,short
+156,Living with the Land,Epcot,2015,15,40,family,short
+156,Living with the Land,Epcot,2016,15,39,family,short
+156,Living with the Land,Epcot,2017,18,46,family,short
+156,Living with the Land,Epcot,2018,19,44,family,short
+156,Living with the Land,Epcot,2019,16,38,family,short
+156,Living with the Land,Epcot,2020,13,32,family,short
+156,Living with the Land,Epcot,2021,9,23,family,short
+156,Living with the Land,Epcot,2022,9,17,family,short
+156,Living with the Land,Epcot,2023,8,15,family,short
+156,Living with the Land,Epcot,2024,8,17,family,short
+156,Living with the Land,Epcot,2025,9,19,family,short
+156,Living with the Land,Epcot,2026,10,23,family,short
+158,Mission: SPACE,Epcot,2015,23,102,thrill,medium
+158,Mission: SPACE,Epcot,2016,23,85,thrill,medium
+158,Mission: SPACE,Epcot,2017,22,53,thrill,medium
+158,Mission: SPACE,Epcot,2018,22,52,thrill,medium
+158,Mission: SPACE,Epcot,2019,25,55,thrill,medium
+158,Mission: SPACE,Epcot,2020,24,51,thrill,medium
+158,Mission: SPACE,Epcot,2021,26,46,thrill,medium
+158,Mission: SPACE,Epcot,2022,17,28,thrill,short
+158,Mission: SPACE,Epcot,2023,15,27,thrill,short
+158,Mission: SPACE,Epcot,2024,18,29,thrill,short
+158,Mission: SPACE,Epcot,2025,17,24,thrill,short
+158,Mission: SPACE,Epcot,2026,16,21,thrill,short
+159,Spaceship Earth,Epcot,2015,17,38,family,short
+159,Spaceship Earth,Epcot,2016,17,41,family,short
+159,Spaceship Earth,Epcot,2017,21,66,family,medium
+159,Spaceship Earth,Epcot,2018,22,54,family,medium
+159,Spaceship Earth,Epcot,2019,20,52,family,medium
+159,Spaceship Earth,Epcot,2020,17,39,family,short
+159,Spaceship Earth,Epcot,2021,16,37,family,short
+159,Spaceship Earth,Epcot,2022,10,20,family,short
+159,Spaceship Earth,Epcot,2023,10,19,family,short
+159,Spaceship Earth,Epcot,2024,10,19,family,short
+159,Spaceship Earth,Epcot,2025,10,19,family,short
+159,Spaceship Earth,Epcot,2026,10,19,family,short
+160,Test Track,Epcot,2015,62,124,thrill,long
+160,Test Track,Epcot,2016,61,118,thrill,long
+160,Test Track,Epcot,2017,69,118,thrill,long
+160,Test Track,Epcot,2018,74,130,thrill,long
+160,Test Track,Epcot,2019,65,103,thrill,long
+160,Test Track,Epcot,2020,53,79,thrill,long
+160,Test Track,Epcot,2021,52,77,thrill,long
+160,Test Track,Epcot,2022,47,63,thrill,long
+160,Test Track,Epcot,2023,45,63,thrill,long
+160,Test Track,Epcot,2024,46,68,thrill,long
+160,Test Track,Epcot,2025,59,79,thrill,long
+160,Test Track,Epcot,2026,59,78,thrill,long
+161,Prince Charming Regal Carrousel,Magic Kingdom,2015,6,6,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2016,7,10,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2017,9,13,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2018,10,14,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2019,10,14,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2020,14,20,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2021,15,25,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2022,9,14,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2023,8,11,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2024,7,10,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2025,7,10,family,short
+161,Prince Charming Regal Carrousel,Magic Kingdom,2026,6,10,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2015,10,34,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2016,11,32,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2017,12,25,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2018,11,24,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2019,10,21,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2020,14,27,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2021,16,27,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2022,13,17,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2023,13,15,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2024,14,15,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2025,13,15,family,short
+171,Mickey's PhilharMagic,Magic Kingdom,2026,12,15,family,short
+248,Astro Orbiter,Magic Kingdom,2015,23,62,family,medium
+248,Astro Orbiter,Magic Kingdom,2016,26,80,family,medium
+248,Astro Orbiter,Magic Kingdom,2017,27,70,family,medium
+248,Astro Orbiter,Magic Kingdom,2018,26,48,family,medium
+248,Astro Orbiter,Magic Kingdom,2019,30,55,family,medium
+248,Astro Orbiter,Magic Kingdom,2020,27,44,family,medium
+248,Astro Orbiter,Magic Kingdom,2021,33,47,family,medium
+248,Astro Orbiter,Magic Kingdom,2022,23,34,family,medium
+248,Astro Orbiter,Magic Kingdom,2023,19,29,family,short
+248,Astro Orbiter,Magic Kingdom,2024,15,25,family,short
+248,Astro Orbiter,Magic Kingdom,2025,11,20,family,short
+248,Astro Orbiter,Magic Kingdom,2026,12,20,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2015,9,18,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2016,5,5,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2017,6,6,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2018,6,6,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2019,6,7,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2022,5,6,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2023,11,11,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2024,13,14,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2025,11,12,family,short
+334,Walt Disney's Enchanted Tiki Room,Magic Kingdom,2026,10,10,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2016,5,5,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2017,5,5,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2018,5,5,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2019,5,6,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2021,5,5,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2022,5,6,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2023,5,6,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2024,5,5,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2025,5,5,family,short
+355,Swiss Family Treehouse,Magic Kingdom,2026,5,5,family,short
+356,The Hall of Presidents,Magic Kingdom,2016,5,5,family,short
+356,The Hall of Presidents,Magic Kingdom,2017,5,5,family,short
+356,The Hall of Presidents,Magic Kingdom,2018,9,9,family,short
+356,The Hall of Presidents,Magic Kingdom,2019,10,11,family,short
+356,The Hall of Presidents,Magic Kingdom,2022,10,11,family,short
+356,The Hall of Presidents,Magic Kingdom,2023,15,16,family,short
+356,The Hall of Presidents,Magic Kingdom,2024,13,14,family,short
+356,The Hall of Presidents,Magic Kingdom,2025,15,15,family,short
+356,The Hall of Presidents,Magic Kingdom,2026,15,15,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2015,5,5,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2016,5,7,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2017,5,5,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2018,6,6,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2019,6,6,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2020,6,9,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2021,6,9,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2022,5,5,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2023,5,5,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2024,5,5,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2025,5,5,family,short
+457,Walt Disney's Carousel of Progress,Magic Kingdom,2026,5,5,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2015,6,6,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2016,7,8,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2017,9,12,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2018,10,14,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2019,10,15,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2020,11,16,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2021,11,17,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2022,11,19,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2023,9,16,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2024,9,18,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2025,9,17,family,short
+466,Gran Fiesta Tour Starring The Three Caballeros,Epcot,2026,8,15,family,short
+651,Gorilla Falls Exploration Trail,Animal Kingdom,2016,5,5,walk-through,short
+651,Gorilla Falls Exploration Trail,Animal Kingdom,2017,5,5,walk-through,short
+651,Gorilla Falls Exploration Trail,Animal Kingdom,2025,5,5,walk-through,short
+651,Gorilla Falls Exploration Trail,Animal Kingdom,2026,5,5,walk-through,short
+655,Wildlife Express Train,Animal Kingdom,2016,10,11,family,short
+655,Wildlife Express Train,Animal Kingdom,2020,26,53,family,medium
+655,Wildlife Express Train,Animal Kingdom,2021,7,14,family,short
+655,Wildlife Express Train,Animal Kingdom,2022,9,10,family,short
+655,Wildlife Express Train,Animal Kingdom,2023,10,12,family,short
+655,Wildlife Express Train,Animal Kingdom,2024,7,8,family,short
+655,Wildlife Express Train,Animal Kingdom,2025,7,10,family,short
+655,Wildlife Express Train,Animal Kingdom,2026,8,14,family,short
+829,Canada Far and Wide in Circle-Vision 360,Epcot,2016,20,20,family,medium
+829,Canada Far and Wide in Circle-Vision 360,Epcot,2019,15,15,family,short
+829,Canada Far and Wide in Circle-Vision 360,Epcot,2025,13,15,family,short
+829,Canada Far and Wide in Circle-Vision 360,Epcot,2026,13,14,family,short
+1181,Walt Disney World Railroad - Fantasyland,Magic Kingdom,2023,15,21,family,short
+1181,Walt Disney World Railroad - Fantasyland,Magic Kingdom,2024,14,21,family,short
+1181,Walt Disney World Railroad - Fantasyland,Magic Kingdom,2025,17,22,family,short
+1181,Walt Disney World Railroad - Fantasyland,Magic Kingdom,2026,19,21,family,short
+1184,A Pirate's Adventure ~ Treasures of the Seven Seas,Magic Kingdom,2019,5,5,family,short
+1189,"Walt Disney World Railroad - Main Street, U.S.A.",Magic Kingdom,2023,13,18,family,short
+1189,"Walt Disney World Railroad - Main Street, U.S.A.",Magic Kingdom,2024,11,16,family,short
+1189,"Walt Disney World Railroad - Main Street, U.S.A.",Magic Kingdom,2025,16,18,family,short
+1189,"Walt Disney World Railroad - Main Street, U.S.A.",Magic Kingdom,2026,19,20,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2015,11,13,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2016,9,13,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2017,10,12,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2018,15,23,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2019,15,21,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2020,19,28,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2021,17,28,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2022,11,18,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2023,9,16,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2024,8,14,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2025,8,13,family,short
+1190,Tomorrowland Transit Authority PeopleMover,Magic Kingdom,2026,7,12,family,short
+1214,Country Bear Musical Jamboree,Magic Kingdom,2015,15,15,show,short
+1214,Country Bear Musical Jamboree,Magic Kingdom,2016,5,5,show,short
+1214,Country Bear Musical Jamboree,Magic Kingdom,2020,21,28,show,medium
+1214,Country Bear Musical Jamboree,Magic Kingdom,2021,15,18,show,short
+1214,Country Bear Musical Jamboree,Magic Kingdom,2022,15,15,show,short
+1214,Country Bear Musical Jamboree,Magic Kingdom,2023,15,15,show,short
+1214,Country Bear Musical Jamboree,Magic Kingdom,2024,14,14,show,short
+1214,Country Bear Musical Jamboree,Magic Kingdom,2025,11,11,show,short
+1214,Country Bear Musical Jamboree,Magic Kingdom,2026,10,10,show,short
+2495,Disney and Pixar Short Film Festival,Epcot,2015,5,5,family,short
+2495,Disney and Pixar Short Film Festival,Epcot,2016,7,8,family,short
+2495,Disney and Pixar Short Film Festival,Epcot,2017,10,17,family,short
+2495,Disney and Pixar Short Film Festival,Epcot,2018,8,8,family,short
+2495,Disney and Pixar Short Film Festival,Epcot,2023,10,10,family,short
+2495,Disney and Pixar Short Film Festival,Epcot,2024,9,15,family,short
+2495,Disney and Pixar Short Film Festival,Epcot,2026,10,10,family,short
+2679,Frozen Ever After,Epcot,2016,84,123,family,long
+2679,Frozen Ever After,Epcot,2017,72,107,family,long
+2679,Frozen Ever After,Epcot,2018,53,86,family,long
+2679,Frozen Ever After,Epcot,2019,52,76,family,long
+2679,Frozen Ever After,Epcot,2020,57,80,family,long
+2679,Frozen Ever After,Epcot,2021,48,69,family,long
+2679,Frozen Ever After,Epcot,2022,48,68,family,long
+2679,Frozen Ever After,Epcot,2023,46,66,family,long
+2679,Frozen Ever After,Epcot,2024,45,62,family,long
+2679,Frozen Ever After,Epcot,2025,38,51,family,medium
+2679,Frozen Ever After,Epcot,2026,42,56,family,medium
+4438,Na'vi River Journey,Animal Kingdom,2017,82,117,family,long
+4438,Na'vi River Journey,Animal Kingdom,2018,78,115,family,long
+4438,Na'vi River Journey,Animal Kingdom,2019,66,99,family,long
+4438,Na'vi River Journey,Animal Kingdom,2020,49,73,family,long
+4438,Na'vi River Journey,Animal Kingdom,2021,45,68,family,long
+4438,Na'vi River Journey,Animal Kingdom,2022,36,55,family,medium
+4438,Na'vi River Journey,Animal Kingdom,2023,37,58,family,medium
+4438,Na'vi River Journey,Animal Kingdom,2024,32,48,family,medium
+4438,Na'vi River Journey,Animal Kingdom,2025,28,42,family,medium
+4438,Na'vi River Journey,Animal Kingdom,2026,26,39,family,medium
+4439,Avatar Flight of Passage,Animal Kingdom,2017,142,206,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2018,129,181,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2019,137,193,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2020,78,112,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2021,71,103,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2022,72,100,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2023,69,96,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2024,65,92,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2025,57,82,thrill,long
+4439,Avatar Flight of Passage,Animal Kingdom,2026,56,82,thrill,long
+5145,Walt Disney Presents,Hollywood Studios,2019,5,5,family,short
+5145,Walt Disney Presents,Hollywood Studios,2020,14,15,family,short
+5145,Walt Disney Presents,Hollywood Studios,2021,16,17,family,short
+5145,Walt Disney Presents,Hollywood Studios,2022,15,15,family,short
+5145,Walt Disney Presents,Hollywood Studios,2023,16,17,family,short
+5145,Walt Disney Presents,Hollywood Studios,2024,12,13,family,short
+5145,Walt Disney Presents,Hollywood Studios,2025,11,11,family,short
+5476,Slinky Dog Dash,Hollywood Studios,2018,72,104,family,long
+5476,Slinky Dog Dash,Hollywood Studios,2019,80,117,family,long
+5476,Slinky Dog Dash,Hollywood Studios,2020,66,96,family,long
+5476,Slinky Dog Dash,Hollywood Studios,2021,68,91,family,long
+5476,Slinky Dog Dash,Hollywood Studios,2022,69,90,family,long
+5476,Slinky Dog Dash,Hollywood Studios,2023,67,93,family,long
+5476,Slinky Dog Dash,Hollywood Studios,2024,67,89,family,long
+5476,Slinky Dog Dash,Hollywood Studios,2025,59,77,family,long
+5476,Slinky Dog Dash,Hollywood Studios,2026,63,84,family,long
+5477,Alien Swirling Saucers,Hollywood Studios,2018,37,66,family,medium
+5477,Alien Swirling Saucers,Hollywood Studios,2019,34,65,family,medium
+5477,Alien Swirling Saucers,Hollywood Studios,2020,24,49,family,medium
+5477,Alien Swirling Saucers,Hollywood Studios,2021,26,50,family,medium
+5477,Alien Swirling Saucers,Hollywood Studios,2022,22,35,family,medium
+5477,Alien Swirling Saucers,Hollywood Studios,2023,18,32,family,short
+5477,Alien Swirling Saucers,Hollywood Studios,2024,18,31,family,short
+5477,Alien Swirling Saucers,Hollywood Studios,2025,16,30,family,short
+5477,Alien Swirling Saucers,Hollywood Studios,2026,16,30,family,short
+6361,Mickey & Minnie's Runaway Railway,Hollywood Studios,2020,60,89,family,long
+6361,Mickey & Minnie's Runaway Railway,Hollywood Studios,2021,46,69,family,long
+6361,Mickey & Minnie's Runaway Railway,Hollywood Studios,2022,41,59,family,medium
+6361,Mickey & Minnie's Runaway Railway,Hollywood Studios,2023,37,56,family,medium
+6361,Mickey & Minnie's Runaway Railway,Hollywood Studios,2024,35,50,family,medium
+6361,Mickey & Minnie's Runaway Railway,Hollywood Studios,2025,34,46,family,medium
+6361,Mickey & Minnie's Runaway Railway,Hollywood Studios,2026,34,45,family,medium
+6368,Millennium Falcon: Smugglers Run,Hollywood Studios,2019,59,95,family,long
+6368,Millennium Falcon: Smugglers Run,Hollywood Studios,2020,54,91,family,long
+6368,Millennium Falcon: Smugglers Run,Hollywood Studios,2021,50,79,family,long
+6368,Millennium Falcon: Smugglers Run,Hollywood Studios,2022,42,66,family,medium
+6368,Millennium Falcon: Smugglers Run,Hollywood Studios,2023,34,61,family,medium
+6368,Millennium Falcon: Smugglers Run,Hollywood Studios,2024,31,53,family,medium
+6368,Millennium Falcon: Smugglers Run,Hollywood Studios,2025,26,45,family,medium
+6368,Millennium Falcon: Smugglers Run,Hollywood Studios,2026,30,49,family,medium
+6369,Star Wars: Rise of the Resistance,Hollywood Studios,2020,25,25,thrill,medium
+6369,Star Wars: Rise of the Resistance,Hollywood Studios,2021,109,158,thrill,long
+6369,Star Wars: Rise of the Resistance,Hollywood Studios,2022,90,121,thrill,long
+6369,Star Wars: Rise of the Resistance,Hollywood Studios,2023,69,98,thrill,long
+6369,Star Wars: Rise of the Resistance,Hollywood Studios,2024,55,77,thrill,long
+6369,Star Wars: Rise of the Resistance,Hollywood Studios,2025,52,71,thrill,long
+6369,Star Wars: Rise of the Resistance,Hollywood Studios,2026,48,66,thrill,long
+6699,Meet Princess Tiana and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2019,35,57,meet-and-greet,medium
+6699,Meet Princess Tiana and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2020,39,60,meet-and-greet,medium
+6699,Meet Princess Tiana and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2022,30,51,meet-and-greet,medium
+6699,Meet Princess Tiana and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2023,33,54,meet-and-greet,medium
+6699,Meet Princess Tiana and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2024,32,52,meet-and-greet,medium
+6699,Meet Princess Tiana and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2025,22,40,meet-and-greet,medium
+6699,Meet Princess Tiana and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2026,23,40,meet-and-greet,medium
+6700,Meet Cinderella and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2019,36,58,meet-and-greet,medium
+6700,Meet Cinderella and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2020,39,59,meet-and-greet,medium
+6700,Meet Cinderella and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2022,34,56,meet-and-greet,medium
+6700,Meet Cinderella and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2023,35,57,meet-and-greet,medium
+6700,Meet Cinderella and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2024,33,53,meet-and-greet,medium
+6700,Meet Cinderella and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2025,29,47,meet-and-greet,medium
+6700,Meet Cinderella and a Visiting Princess at Princess Fairytale Hall,Magic Kingdom,2026,27,45,meet-and-greet,medium
+6701,Meet Anna and Elsa at Royal Sommerhus,Epcot,2019,25,49,meet-and-greet,medium
+6701,Meet Anna and Elsa at Royal Sommerhus,Epcot,2020,33,62,meet-and-greet,medium
+6701,Meet Anna and Elsa at Royal Sommerhus,Epcot,2022,33,60,meet-and-greet,medium
+6701,Meet Anna and Elsa at Royal Sommerhus,Epcot,2023,33,55,meet-and-greet,medium
+6701,Meet Anna and Elsa at Royal Sommerhus,Epcot,2024,35,58,meet-and-greet,medium
+6701,Meet Anna and Elsa at Royal Sommerhus,Epcot,2025,39,63,meet-and-greet,medium
+6701,Meet Anna and Elsa at Royal Sommerhus,Epcot,2026,40,75,meet-and-greet,medium
+6703,Meet Olaf at Celebrity Spotlight,Hollywood Studios,2019,13,33,meet-and-greet,short
+6703,Meet Olaf at Celebrity Spotlight,Hollywood Studios,2020,25,47,meet-and-greet,medium
+6703,Meet Olaf at Celebrity Spotlight,Hollywood Studios,2022,27,49,meet-and-greet,medium
+6703,Meet Olaf at Celebrity Spotlight,Hollywood Studios,2023,19,41,meet-and-greet,short
+6703,Meet Olaf at Celebrity Spotlight,Hollywood Studios,2024,16,39,meet-and-greet,short
+6703,Meet Olaf at Celebrity Spotlight,Hollywood Studios,2025,13,34,meet-and-greet,short
+6703,Meet Olaf at Celebrity Spotlight,Hollywood Studios,2026,15,34,meet-and-greet,short
+6704,Meet Disney Stars at Red Carpet Dreams,Hollywood Studios,2019,30,57,meet-and-greet,medium
+6704,Meet Disney Stars at Red Carpet Dreams,Hollywood Studios,2020,33,60,meet-and-greet,medium
+6704,Meet Disney Stars at Red Carpet Dreams,Hollywood Studios,2022,45,67,meet-and-greet,long
+6704,Meet Disney Stars at Red Carpet Dreams,Hollywood Studios,2023,38,60,meet-and-greet,medium
+6704,Meet Disney Stars at Red Carpet Dreams,Hollywood Studios,2024,36,58,meet-and-greet,medium
+6704,Meet Disney Stars at Red Carpet Dreams,Hollywood Studios,2025,33,54,meet-and-greet,medium
+6704,Meet Disney Stars at Red Carpet Dreams,Hollywood Studios,2026,31,52,meet-and-greet,medium
+7323,Awesome Planet,Epcot,2020,15,25,family,short
+7323,Awesome Planet,Epcot,2021,9,15,family,short
+7323,Awesome Planet,Epcot,2022,15,19,family,short
+7323,Awesome Planet,Epcot,2023,11,11,family,short
+7323,Awesome Planet,Epcot,2024,9,10,family,short
+7323,Awesome Planet,Epcot,2025,13,13,family,short
+7333,Vacation Fun - An Original Animated Short with Mickey & Minnie,Hollywood Studios,2020,11,18,family,short
+7333,Vacation Fun - An Original Animated Short with Mickey & Minnie,Hollywood Studios,2021,11,13,family,short
+7333,Vacation Fun - An Original Animated Short with Mickey & Minnie,Hollywood Studios,2022,10,10,family,short
+7333,Vacation Fun - An Original Animated Short with Mickey & Minnie,Hollywood Studios,2023,10,10,family,short
+7333,Vacation Fun - An Original Animated Short with Mickey & Minnie,Hollywood Studios,2024,10,10,family,short
+7333,Vacation Fun - An Original Animated Short with Mickey & Minnie,Hollywood Studios,2025,10,10,family,short
+7333,Vacation Fun - An Original Animated Short with Mickey & Minnie,Hollywood Studios,2026,10,10,family,short
+10914,Remy's Ratatouille Adventure,Epcot,2022,57,83,family,long
+10914,Remy's Ratatouille Adventure,Epcot,2023,57,83,family,long
+10914,Remy's Ratatouille Adventure,Epcot,2024,56,77,family,long
+10914,Remy's Ratatouille Adventure,Epcot,2025,46,64,family,long
+10914,Remy's Ratatouille Adventure,Epcot,2026,46,62,family,long
+10916,Guardians of the Galaxy: Cosmic Rewind,Epcot,2022,30,30,thrill,medium
+10916,Guardians of the Galaxy: Cosmic Rewind,Epcot,2023,38,54,thrill,medium
+10916,Guardians of the Galaxy: Cosmic Rewind,Epcot,2024,26,41,thrill,medium
+10916,Guardians of the Galaxy: Cosmic Rewind,Epcot,2025,59,80,thrill,long
+10916,Guardians of the Galaxy: Cosmic Rewind,Epcot,2026,69,88,thrill,long
+11527,TRON Lightcycle / Run,Magic Kingdom,2023,65,65,thrill,long
+11527,TRON Lightcycle / Run,Magic Kingdom,2024,55,84,thrill,long
+11527,TRON Lightcycle / Run,Magic Kingdom,2025,62,92,thrill,long
+11527,TRON Lightcycle / Run,Magic Kingdom,2026,65,97,thrill,long
+12387,"Journey of Water, Inspired by Moana",Epcot,2024,5,5,walk-through,short
+12387,"Journey of Water, Inspired by Moana",Epcot,2025,7,7,walk-through,short
+12425,Meet Edna Mode at the Edna Mode Experience,Hollywood Studios,2023,8,11,meet-and-greet,short
+12425,Meet Edna Mode at the Edna Mode Experience,Hollywood Studios,2024,14,16,meet-and-greet,short
+12425,Meet Edna Mode at the Edna Mode Experience,Hollywood Studios,2025,14,15,meet-and-greet,short
+12425,Meet Edna Mode at the Edna Mode Experience,Hollywood Studios,2026,14,15,meet-and-greet,short
+13627,Meet Beloved Disney Pals at Mickey & Friends,Epcot,2024,27,48,meet-and-greet,medium
+13627,Meet Beloved Disney Pals at Mickey & Friends,Epcot,2025,23,39,meet-and-greet,medium
+13627,Meet Beloved Disney Pals at Mickey & Friends,Epcot,2026,22,38,meet-and-greet,medium
+13630,Tiana's Bayou Adventure,Magic Kingdom,2024,24,41,thrill,medium
+13630,Tiana's Bayou Adventure,Magic Kingdom,2025,35,59,thrill,medium
+13630,Tiana's Bayou Adventure,Magic Kingdom,2026,34,61,thrill,medium
+14859,The Little Mermaid – A Musical Adventure,Hollywood Studios,2025,49,75,show,long
+14927,Meet Mickey Mouse and Minnie Mouse at Mickey's Not-So-Scary Halloween Party,Magic Kingdom,2025,30,60,meet-and-greet,medium
+14927,Meet Mickey Mouse and Minnie Mouse at Mickey's Not-So-Scary Halloween Party,Magic Kingdom,2026,25,49,meet-and-greet,medium
+14928,Meet Jack Skellington and Sally at Mickey's Not-So-Scary Halloween Party,Magic Kingdom,2025,58,89,meet-and-greet,long
+14928,Meet Jack Skellington and Sally at Mickey's Not-So-Scary Halloween Party,Magic Kingdom,2026,58,82,meet-and-greet,long
+14943,Zootopia: Better Zoogether!,Animal Kingdom,2025,14,22,show,short
+14943,Zootopia: Better Zoogether!,Animal Kingdom,2026,12,19,show,short
+16342,Rock ’n’ Roller Coaster Starring The Muppets,Hollywood Studios,2026,48,67,show,long
+16467,Soarin' Across America,Epcot,2026,18,33,family,short
+16545,Bluey's Wild World at Conservation Station,Animal Kingdom,2026,19,36,family,short
+17526,Meet Festive Disney Pals at Mickey’s Not-So-Scary Halloween Party,Magic Kingdom,2026,32,52,meet-and-greet,medium

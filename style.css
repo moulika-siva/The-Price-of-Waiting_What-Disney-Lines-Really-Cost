@@ -156,28 +156,15 @@
   }
 
  /* radio button */
-.vega-bindings { margin-top: 0.75rem; }
-.vega-bind-name { font-weight: 700; margin-right: 0.5rem; }
-.vega-bind-radio input {
-  position: absolute;
-  opacity: 0;
-}
-.vega-bind-radio input + label {
-  display: inline-block;
-  padding: 0.35rem 0.9rem;
-  margin: 0.25rem 0.35rem 0.25rem 0;
-  border: 1px solid #C9D2E6;
-  border-radius: 999px;
-  background: #FFFFFF;
-  color: #1E2B4F;
-  cursor: pointer;
-}
-.vega-bind-radio input:checked + label {
-  background: #1E2B4F;
-  border-color: #1E2B4F;
-  color: #FFFFFF;
-}
-.vega-bind-radio input:focus-visible + label {
-  outline: 3px solid #E2A72E;
-  outline-offset: 2px;
-}
+ .chart { color: #1E2B4F; }
+ .vega-bindings { margin-top: 0.75rem; font-size: 0.95rem; }
+ .vega-bind-name { font-weight: 700; margin-right: 0.5rem; }
+ .vega-bind-radio input {
+   accent-color: #1E2B4F;
+   margin: 0 0.3rem 0 0.9rem;
+   cursor: pointer;
+   transform: scale(1.15);
+ }
+ .vega-bind-radio label { cursor: pointer; }
+
+ .chart { color-scheme: light; }
