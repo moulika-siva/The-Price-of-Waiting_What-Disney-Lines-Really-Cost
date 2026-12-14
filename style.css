@@ -168,3 +168,44 @@
  .vega-bind-radio label { cursor: pointer; }
 
  .chart { color-scheme: light; }
+
+ /* Wider page so charts and text can sit side by side */
+main, header.hero, footer { max-width: 1320px; }
+
+/* Each visualization: chart on the left, text on the right */
+.viz { margin-top: 3rem; }
+.viz-row {
+  display: grid;
+  grid-template-columns: fit-content(900px) minmax(280px, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+.viz-row .chart, .viz-row .tableau-embed { margin: 0; }
+
+/* Text column stays in view while scrolling past tall charts */
+.viz-text {
+  position: sticky;
+  top: 4.5rem;
+}
+.viz-label {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0 0 0.3rem;
+}
+.viz-text .how-to { margin-bottom: 1.25rem; }
+.viz-text p { max-width: none; }
+
+/* Stack chart and text on smaller screens */
+@media (max-width: 1100px) {
+  .viz-row, .viz-row--wide { grid-template-columns: 1fr; }
+  .viz-text { position: static; }
+}
+
+/* Viz 5: Tableau on the left with a set width, text on the right */
+.viz-row--tableau { grid-template-columns: minmax(0, 760px) minmax(280px, 1fr); }
+.viz-row--tableau .tableau-embed { width: 100%; }
+
+@media (max-width: 1100px) {
+  .viz-row--tableau { grid-template-columns: 1fr; }
+}

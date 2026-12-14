@@ -59,34 +59,72 @@
   <section id="visualizations">
     <h2>Visualizations</h2>
 
-    <h3>1. Crowds Through the Year at Each Park </h3>
-    <p class="how-to">Each line is one park's weekly crowd score, smoothed over three weeks. Use the "Days shown" buttons to switch between all days, weekdays only, or weekends only (weekend lines are bumpier, since each point averages just two days). Click a park in the legend to highlight it, and click empty space to reset. Drag across the gray strip below the chart to zoom into part of the year, and click the strip to zoom back out. Hover over a line to see the exact score for that week.</p>
-    <div class="chart" data-spec="viz2_crowd_trends.json"><p class="chart-placeholder">Loading chart…</p></div>
-    <p class="takeaway">This chart uses Queue-Times' daily crowd score (higher means busier, not a visitor count) for 2025 only, since scores can't be compared across years, and it leaves out five Hollywood Studios days recorded as 0 while the park was open. All four parks follow the same shape: busy in winter, a dip through summer and early fall, and a spike around New Year's. September is the quietest month at three parks (Epcot's is July), and summer sits well below winter everywhere, which helps families tied to a school calendar. Weekends are busier at Animal Kingdom and Epcot but slightly lighter at Hollywood Studios and Magic Kingdom, so taking a weekday off matters most at the first two.</p>
+    <article class="viz">
+      <h3>1. Crowds Through the Year at Each Park</h3>
+      <div class="viz-row">
+        <div class="chart" data-spec="viz2_crowd_trends.json"><p class="chart-placeholder">Loading chart…</p></div>
+        <div class="viz-text">
+          <p class="viz-label">How to use</p>
+          <p class="how-to">Each line is one park's weekly crowd score, smoothed over three weeks. Use the "Days shown" buttons to switch between all days, weekdays only, or weekends only (weekend lines are bumpier, since each point averages just two days). Click a park in the legend to highlight it, and click empty space to reset. Drag across the gray strip below the chart to zoom into part of the year, and click the strip to zoom back out. Hover over a line to see the exact score for that week.</p>
+          <p class="viz-label">Takeaway</p>
+          <p class="takeaway">This chart uses Queue-Times' daily crowd score (higher means busier, not a visitor count) for 2025 only, since scores can't be compared across years, and it leaves out five Hollywood Studios days recorded as 0 while the park was open. All four parks follow the same shape: busy in winter, a dip through summer and early fall, and a spike around New Year's. September is the quietest month at three parks (Epcot's is July), and summer sits well below winter everywhere, which helps families tied to a school calendar. Weekends are busier at Animal Kingdom and Epcot but slightly lighter at Hollywood Studios and Magic Kingdom, so taking a weekday off matters most at the first two.</p>
+        </div>
+      </div>
+    </article>
 
+    <article class="viz">
+      <h3>2. When are the Parks the Busiest?</h3>
+      <div class="viz-row">
+        <div class="chart" data-spec="viz1_busiest_times_heatmap.json"><p class="chart-placeholder">Loading chart…</p></div>
+        <div class="viz-text">
+          <p class="viz-label">How to use</p>
+          <p class="how-to">Pick a park from the dropdown, or leave it on "All parks" to see the average of the four. Each square is one day in 2025, and darker means busier (the legend shows the five shades). Gold dots mark federal holidays. Hover over a square to see the date, its score, whether it's a holiday, the quietest park that day, and all four parks' scores. Empty squares are dates that don't exist, such as February 30, or days left out of a park's view.</p>
+          <p class="viz-label">Takeaway</p>
+          <p class="takeaway">The busiest stretch of the year is the winter break, from about December 27 to January 6, when scores average almost twice the rest of the year. Federal holidays alone don't reliably bring bigger crowds: Presidents' Day and Juneteenth were busier than the days around them, while Memorial Day and Labor Day were lighter. The spike that does show up is the week before Easter, not Easter Sunday itself. September and October have the palest squares, and hovering shows which park is quietest on any day (Hollywood Studios on 170 days, Magic Kingdom on 129).</p>
+        </div>
+      </div>
+    </article>
 
-    <h3>2. When are the Parks the Busiest?</h3>
-    <p class="how-to">Pick a park from the dropdown, or leave it on "All parks" to see the average of the four. Each square is one day in 2025, and darker means busier (the legend shows the five shades). Gold dots mark federal holidays. Hover over a square to see the date, its score, whether it's a holiday, the quietest park that day, and all four parks' scores. Empty squares are dates that don't exist, such as February 30, or days left out of a park's view.</p>
-      <div class="chart" data-spec="viz1_busiest_times_heatmap.json"><p class="chart-placeholder">Loading chart…</p></div>
-    <p class="takeaway">The busiest stretch of the year is the winter break, from about December 27 to January 6, when scores average almost twice the rest of the year. Federal holidays alone don't reliably bring bigger crowds: Presidents' Day and Juneteenth were busier than the days around them, while Memorial Day and Labor Day were lighter. The spike that does show up is the week before Easter, not Easter Sunday itself. September and October have the palest squares, and hovering shows which park is quietest on any day (Hollywood Studios on 170 days, Magic Kingdom on 129).</p>
+    <article class="viz">
+      <h3>3. Which Park is Quietest Each Month?</h3>
+      <div class="viz-row">
+        <div class="chart" data-spec="viz3_quietest_park.json"><p class="chart-placeholder">Loading chart…</p></div>
+        <div class="viz-text">
+          <p class="viz-label">How to use</p>
+          <p class="how-to">Find your travel month and read across. Each dot is one park's median crowd score, so dots further left mean fewer crowds. The ringed dot and the name on the right show the quietest park, and a longer gray line means the parks were further apart that month.</p>
+          <p class="viz-label">Takeaway</p>
+          <p class="takeaway">We wanted to see whether one park is always the quietest, or whether it depends on when you go. Hollywood Studios came out as the quietest park in eight of the twelve months, while Magic Kingdom was quietest in May, August, and October and tied with Epcot in July. What surprised us was Epcot, which was one of the calmest parks in the summer but the busiest in six months of the year, peaking at 73 in January. The gray lines showed that in January, March, October, and November the quietest and busiest parks were more than 30 points apart, so picking the right park matters most then. In July and August the parks were much closer together, so families can choose based on the rides and attractions their kids want to do most.</p>
+        </div>
+      </div>
+    </article>
 
-    
-    <h3>3. Which Park is Quietest Each Month?</h3>
-    <p class="how-to">Find your travel month and read across. Each dot is one park's median crowd score, so dots further left mean fewer crowds. The ringed dot and the name on the right show the quietest park, and a longer gray line means the parks were further apart that month.</p>
-    <div class="chart" data-spec="viz3_quietest_park.json"><p class="chart-placeholder">Loading chart…</p></div>
-    <p class="takeaway">We wanted to see whether one park is always the quietest, or whether it depends on when you go. Hollywood Studios came out as the quietest park in eight of the twelve months, while Magic Kingdom was quietest in May, August, and October and tied with Epcot in July. What surprised us was Epcot, which was one of the calmest parks in the summer but the busiest in six months of the year, peaking at 73 in January. The gray lines showed that in January, March, October, and November the quietest and busiest parks were more than 30 points apart, so picking the right park matters most then. In July and August the parks were much closer together, so families can choose based on the rides and attractions their kids want to do most.</p>
+    <article class="viz">
+      <h3>4. Which Rides Have Long or Unpredictable Waits?</h3>
+      <div class="viz-row">
+        <div class="chart" data-spec="viz4_rides_worth_wait.json"><p class="chart-placeholder">Loading chart…</p></div>
+        <div class="viz-text">
+          <p class="viz-label">How to use</p>
+          <p class="how-to">Pick a category with the buttons and a park from the dropdown below the chart. The dark bar is a ride's average wait and the light bar is its longest wait of the year. Orange rides had a longest wait at least twice their average, blue rides stayed within 25% of their average, gray rides fell in between, and hovering shows each ride's exact numbers.</p>
+          <p class="viz-label">Takeaway</p>
+          <p class="takeaway">The chart opens on Magic Kingdom's family rides, where Peter Pan's Flight has the longest average wait at about 37 minutes, but its busiest day only reached 49, so its line is long but fairly predictable. Further down, Pirates of the Caribbean is one of the rides that spiked. It averaged about 16 minutes but doubled to 33 on its busiest day, while blue rides like Mickey's PhilharMagic and The Hall of Presidents stayed around 15 minutes all year. Switching to Animal Kingdom shows the biggest family spike, Kilimanjaro Safaris, which averaged 32 minutes but reached 65, and in Hollywood Studios, Slinky Dog Dash had the longest family wait at close to an hour. Meet-and-greets also spike, with Meet Olaf going from 13 to 34 minutes and Meet Mickey from 22 to 49. One pattern surprised us: 10 of the 13 rides that spike average under 20 minutes, so for most of them, doubling only adds a few minutes. That makes Kilimanjaro Safaris and the meet-and-greets the spikes most worth planning around.</p>
+        </div>
+      </div>
+    </article>
 
-    <h3>4. Which Rides Have Long or Unpredictable Waits?</h3>
-    <p class="how-to">Pick a category with the buttons and a park from the dropdown below the chart. The dark bar is a ride's average wait and the light bar is its longest wait of the year. Orange rides had a longest wait at least twice their average, blue rides stayed within 25% of their average, gray rides fell in between, and hovering shows each ride's exact numbers.</p>
-    <div class="chart" data-spec="viz4_rides_worth_wait.json"><p class="chart-placeholder">Loading chart…</p></div>
-    <p class="takeaway">The chart opens on Magic Kingdom's family rides, where Peter Pan's Flight has the longest average wait at about 37 minutes, but its busiest day only reached 49, so its line is long but fairly predictable. Further down, Pirates of the Caribbean is one of the rides that spiked. It averaged about 16 minutes but doubled to 33 on its busiest day, while blue rides like Mickey's PhilharMagic and The Hall of Presidents stayed around 15 minutes all year. Switching to Animal Kingdom shows the biggest family spike, Kilimanjaro Safaris, which averaged 32 minutes but reached 65, and in Hollywood Studios, Slinky Dog Dash had the longest family wait at close to an hour. Meet-and-greets also spike, with Meet Olaf going from 13 to 34 minutes and Meet Mickey from 22 to 49. One pattern surprised us: 10 of the 13 rides that spike average under 20 minutes, so for most of them, doubling only adds a few minutes. That makes Kilimanjaro Safaris and the meet-and-greets the spikes most worth planning around.</p>
-
-    <h3>5. Short Waits by Park</h3>
-    <p class="how-to">Hover over any colored section of a donut to see the list of rides in that wait group, along with each ride's average wait time. Green sections are short waits (under 20 minutes), yellow are medium (20 to 45 minutes), and red are long (over 45 minutes).</p>
-    <div class="tableau-embed">
-      <div class='tableauPlaceholder' id='viz1797272378917' style='position: relative'><noscript><a href='#'><img alt='Short Waits by Park: Share of Rides Under 20 Minutes ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Vi&#47;Visualization5_17962553337020&#47;ShortWaitsbyParkShareofRidesUnder20Minutes&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Visualization5_17962553337020&#47;ShortWaitsbyParkShareofRidesUnder20Minutes' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Vi&#47;Visualization5_17962553337020&#47;ShortWaitsbyParkShareofRidesUnder20Minutes&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1797272378917');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
-    </div>
-    <p class="takeaway">We wanted to find out which Disney World park lets you spend the most time on rides instead of waiting for them, so we sorted every ride by its average 2025 wait into short, medium, and long. Epcot was the clear winner, with 10 of its 16 rides averaging under 20 minutes, so you can move from one attraction to the next without losing much of your day. Hollywood Studios was a different story, since fewer than half of its rides are short waits and more of its donut is red, which means more time standing in line. The chart shows that picking the right park can save you hours before you even decide which rides to go on.</p>
+    <article class="viz">
+      <h3>5. Short Waits by Park</h3>
+      <div class="viz-row viz-row--tableau">
+        <div class="tableau-embed">
+          <div class='tableauPlaceholder' id='viz1797272378917' style='position: relative'><noscript><a href='#'><img alt='Short Waits by Park: Share of Rides Under 20 Minutes ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Vi&#47;Visualization5_17962553337020&#47;ShortWaitsbyParkShareofRidesUnder20Minutes&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Visualization5_17962553337020&#47;ShortWaitsbyParkShareofRidesUnder20Minutes' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Vi&#47;Visualization5_17962553337020&#47;ShortWaitsbyParkShareofRidesUnder20Minutes&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1797272378917');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height='960px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+        </div>
+        <div class="viz-text">
+          <p class="viz-label">How to use</p>
+          <p class="how-to">Hover over any colored section of a donut to see the list of rides in that wait group, along with each ride's average wait time. Green sections are short waits (under 20 minutes), yellow are medium (20 to 45 minutes), and red are long (over 45 minutes).</p>
+          <p class="viz-label">Takeaway</p>
+          <p class="takeaway">We wanted to find out which Disney World park lets you spend the most time on rides instead of waiting for them, so we sorted every ride by its average 2025 wait into short, medium, and long. Epcot was the clear winner, with 10 of its 16 rides averaging under 20 minutes, so you can move from one attraction to the next without losing much of your day. Hollywood Studios was a different story, since fewer than half of its rides are short waits and more of its donut is red, which means more time standing in line. The chart shows that picking the right park can save you hours before you even decide which rides to go on.</p>
+        </div>
+      </div>
+    </article>
   </section>
 
   <section id="findings">
@@ -98,10 +136,10 @@
 
   <section id="conclusion">
     <h2>Conclusion</h2>
-    <p>To wrap up, we set out to help families with kids ages 8 to 12 answer three questions: when to go, which park to pick, and which rides are worth the wait.</p>
+    <p>To wrap up, we set out to help families with kids ages 8 to 12 answer three questions: when to go, which park to pick, and which rides have waits worth planning around.</p>
     <p>For timing, early September was the quietest stretch of 2025 at most parks, while the winter break (late December to early January) was the busiest everywhere. Families who can't pull their kids out of school can look at June through August, which sat well below winter at all four parks. Taking a weekday off matters most at Animal Kingdom and Epcot, where weekends were busier, but not at Hollywood Studios or Magic Kingdom.</p>
     <p>For choosing a park, our biggest lesson was that the quietest park isn't always the one with the shortest lines. Hollywood Studios had the lowest crowds, but Epcot had far more short-wait rides. Families should look at both crowd levels and ride waits before deciding.</p>
-    <p>And once you're in the park, ride the headliners first thing in the morning, save the rides that spike on busy days for quieter times, and fill the gaps with the short, steady attractions.</p>
+    <p>And once you're in the park, plan your day around the headliners, save the rides that spike on busy days for quieter times, and fill the gaps with the short, steady attractions.</p>
     <p><strong>Future work.</strong> Right now we only have yearly averages, so with hourly wait data we could tell families the best time of day to hop on each ride. We also want to test whether these patterns hold up year after year, especially the weekend differences, and add school breaks and Easter, which our data doesn't flag as holidays. These findings would contribute to a greater application: a trip planner where you just type in your dates and your kids' favorite rides, and it builds out your whole day for you.</p>
     <p>Disney already sells line-skipping passes because people value their time. We hope this project shows that with a little planning, families can get a lot of that time back for free!</p>
   </section>
