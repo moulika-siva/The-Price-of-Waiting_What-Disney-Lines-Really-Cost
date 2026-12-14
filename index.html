@@ -34,7 +34,7 @@
   <div class="sign" role="img" aria-label="Posted wait sign: 62 minutes">
     <p class="sign-label">Posted wait</p>
     <p class="sign-number">62 min</p>
-    <p class="sign-caption">The longest average posted wait of any Walt Disney World attraction in 2025.</p>
+    <p class="sign-caption">TRON Lightcycle / Run had the longest average posted wait of any Walt Disney World attraction in 2025.</p>
   </div>
 </header>
 
@@ -47,13 +47,13 @@
     <ol class="questions">
       <li>When is the best time of year to visit?</li>
       <li>Which park should one pick?</li>
-      <li>Which rides are actually worth the wait?</li>
+      <li>Which rides have waits worth planning around?</li>
     </ol>
   </section>
 
   <section id="data">
     <h2>About the Data</h2>
-    <p>We use two files from the Kaggle dataset <a href="https://www.kaggle.com/datasets/chadwambles/walt-disney-world-wait-times">"Walt Disney World Wait Times and Crowd Calendar"</a> by chadwambles, which collected its data from <a href="https://queue-times.com/">Queue-Times</a>. The first is a daily crowd calendar with 16,682 rows and 20 columns, covering each of the four parks on each day from January 2015 through September 2026. Its attributes include the park, date, Queue-Times' crowd score (higher means busier), operating hours, and flags for weekends, holidays, special events, and rain. The second is a ride summary with 2,022 rows and 8 columns, giving each ride's average and maximum wait time in minutes for each year, plus its name, park, and whether it has been retired. The 2020 data is incomplete because of the pandemic closure, 2026 ends in September, and the dataset notes that crowd scores can't be compared across years, so we focus on patterns within 2025, the most recent full year. We cleaned both files by flagging days with a crowd score of 0, filling missing operating hours, removing retired rides, reshaping the ride table to one row per ride per year, and adding our own ride categories.</p>
+    <p>We use two files from the Kaggle dataset <a href="https://www.kaggle.com/datasets/chadwambles/walt-disney-world-wait-times">"Walt Disney World Wait Times and Crowd Calendar"</a> by chadwambles, which collected its data from <a href="https://queue-times.com/">Queue-Times</a>. The first is a daily crowd calendar with 16,682 rows and 20 columns, covering each of the four parks on each day from January 2015 through September 2026. Its attributes include the park, date, Queue-Times' crowd score (higher means busier), operating hours, and flags for weekends, holidays, special events, and rain. The second is a ride summary with 2,022 rows and 8 columns, giving each ride's average and maximum wait time in minutes for each year, plus its name, park, and whether it has been retired. The 2020 data is incomplete because of the pandemic closure, 2026 ends in September, and the dataset notes that crowd scores can't be compared across years, so we focus on patterns within 2025, the most recent full year. We cleaned both files by flagging days with a crowd score of 0, filling missing operating hours, removing retired rides, reshaping the ride table to one row per ride per year, and adding our own ride categories. Because the original data doesn't label ride types, our team assigned each ride a category (family, thrill, show, meet-and-greet, or walk-through) based on keywords in its name, and rides that didn't match any keyword were counted as family rides.</p>
   </section>
 
   <section id="visualizations">
@@ -93,7 +93,7 @@
     <h2>Findings</h2>
     <p><strong>Plan around September, and avoid the winter holidays.</strong> Across our crowd visualizations, early September stood out as the quietest stretch of 2025 at Magic Kingdom, Animal Kingdom, and Hollywood Studios, while January, February, and the weeks around New Year's were the busiest at every park. For families working around a school calendar, we found that even a few days off in September could save hours of standing in line.</p>
     <p><strong>The quietest park isn't always the one with the shortest lines.</strong> One of our most interesting discoveries came from comparing our crowd charts with our ride charts. Hollywood Studios had the lowest crowds in eight of twelve months, but fewer than half of its rides were short waits, and headliners like Slinky Dog Dash still drew long lines. Epcot showed the opposite pattern: it had the highest crowd scores for much of the year, yet 10 of its 16 rides averaged under 20 minutes. Based on this, we'd suggest families look at both how crowded a park is and how long its rides tend to be before choosing where to go.</p>
-    <p><strong>Ride the headliners first, and save the unpredictable rides for quiet days.</strong> Our ride comparison showed that rides with long but steady waits are worth doing first thing in the morning, while rides that spike on busy days are better saved for a quieter month or time of day. Short, steady attractions can fill in the gaps anytime.</p>
+    <p><strong>Plan around the headliners, and watch for the few big spikes.</strong> Our ride comparison showed that headliners like Slinky Dog Dash and Peter Pan's Flight have long but fairly predictable waits, so families can build their day around them. Most rides that double on busy days are short ones where the extra wait is only a few minutes, but a few, like Kilimanjaro Safaris and character meet-and-greets, can add 20 minutes or more, so they're better saved for one of the quieter months. Short, steady attractions are easy to fit in anytime.</p>
   </section>
 
   <section id="conclusion">
