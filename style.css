@@ -10,20 +10,6 @@
     --link: #0B5FA5;
   }
   
-  @media (prefers-color-scheme: dark) {
-    :root {
-      color-scheme: dark;
-      --bg: #121A2E;
-      --surface: #1C2742;
-      --ink: #E8ECF4;
-      --muted: #A9B3C9;
-      --line: #2E3B5C;
-      --board: #0C1326;
-      --gold: #F0BC4C;
-      --link: #8CC4F5;
-    }
-  }
-  
   * { box-sizing: border-box; }
   
   html { scroll-behavior: smooth; }
@@ -209,3 +195,10 @@ main, header.hero, footer { max-width: 1320px; }
 @media (max-width: 1100px) {
   .viz-row--tableau { grid-template-columns: 1fr; }
 }
+
+/* Line the nav up with the wider page */
+nav ul { max-width: 1320px; }
+
+/* Make "How to use" match the takeaway text */
+.viz-text .how-to { color: var(--ink); font-size: 1rem; }
+.viz-text .takeaway { font-size: 1rem; }
